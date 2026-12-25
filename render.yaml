@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: death-to-fascism-mp
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: MAX_PLAYERS
+        value: "16"
